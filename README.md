@@ -2,7 +2,7 @@
 
 Towerleaf helps home gardeners track hydroponic towers and soil pots on Android. A gardener can search for a plant in four languages, check how many slots remain in a tower and schedule the next harvest check.
 
-<img src="docs/Garden.png" width="245" alt="Tower capacity and harvest dates" /> <img src="docs/Plant.png" width="245" alt="Plant search results" /> <img src="docs/Pots.png" width="245" alt="Soil pot care reminders" />
+<img src="Towerleaf/docs/Garden.png" width="245" alt="Tower capacity and harvest dates" /> <img src="Towerleaf/docs/Plant.png" width="245" alt="Plant search results" /> <img src="Towerleaf/docs/Pots.png" width="245" alt="Soil pot care reminders" />
 
 ## How it works
 
@@ -11,35 +11,35 @@ Towerleaf helps home gardeners track hydroponic towers and soil pots on Android.
 - **iNaturalist and Open-Meteo** provide additional plant lookups and local weather. The garden still works offline.
 - **JUnit and Robolectric** cover search, storage, reminders and Android screens. All 48 automated tests passed for version 1.5.
 
-See the [Java walkthrough](START-HERE.md) or jump to the [build instructions](#build).
+See the [Java walkthrough](Towerleaf/START-HERE.md) or jump to the [build instructions](#build).
 
 ## Search by a name you know
 
-Try typing **limau**, **cili**, **空心** or **தக்காள**. Tap a suggested name to see its card. Search for **sawi** to compare several matches. Check the scientific name before saving. The [multilingual directory](docs/DIRECTORY.md) lists all entries in Malay, English, Mandarin and Tamil.
+Try typing **limau**, **cili**, **空心** or **தக்காள**. Tap a suggested name to see its card. Search for **sawi** to compare several matches. Check the scientific name before saving. The [multilingual directory](Towerleaf/docs/DIRECTORY.md) lists all entries in Malay, English, Mandarin and Tamil.
 
-![Four examples of plant suggestions](docs/Search.png)
+![Four examples of plant suggestions](Towerleaf/docs/Search.png)
 
 ## App language
 
-Tap **EN ▾** or **Menu → Language**. Choose English, Bahasa Melayu, 简体中文 (Mandarin) or தமிழ். The app saves your choice on the device. See the [language walkthrough](docs/LANGUAGES.md) for how labels, reminders and plant names work.
+Tap **EN ▾** or **Menu → Language**. Choose English, Bahasa Melayu, 简体中文 (Mandarin) or தமிழ். The app saves your choice on the device. See the [language walkthrough](Towerleaf/docs/LANGUAGES.md) for how labels, reminders and plant names work.
 
-![Garden in English, Malay, Simplified Chinese and Tamil](docs/Languages.png)
+![Garden in English, Malay, Simplified Chinese and Tamil](Towerleaf/docs/Languages.png)
 
 ## Smart planting
 
-<img src="docs/Picker.png" width="265" alt="Search saved cards" /> <img src="docs/Smart.png" width="265" alt="Automatic planting form" /> <img src="docs/Limit.png" width="265" alt="Inline slot error" />
+<img src="Towerleaf/docs/Picker.png" width="265" alt="Search saved cards" /> <img src="Towerleaf/docs/Smart.png" width="265" alt="Automatic planting form" /> <img src="Towerleaf/docs/Limit.png" width="265" alt="Inline slot error" />
 
-Start with the [Smart planting guide](docs/SMART.md). Add your first card to **Plant → My plants**. Open **My Towers → Add plants** or **My Pots → Add pot** and select it. A saved profile provides the care notes and timing. Only tower batches have local care overrides. The first day of a known harvest range starts the harvest check. Cards without numerical durations leave the check unset.
+Start with the [Smart planting guide](Towerleaf/docs/SMART.md). Add your first card to **Plant → My plants**. Open **My Towers → Add plants** or **My Pots → Add pot** and select it. A saved profile provides the care notes and timing. Only tower batches have local care overrides. The first day of a known harvest range starts the harvest check. Cards without numerical durations leave the check unset.
 
 ## Towers and pots
 
-<img src="docs/Pump.png" width="300" alt="Pump schedule preview and cycle timeline" /> <img src="docs/Pots.png" width="300" alt="Soil pot dashboard with a moisture check" />
+<img src="Towerleaf/docs/Pump.png" width="300" alt="Pump schedule preview and cycle timeline" /> <img src="Towerleaf/docs/Pots.png" width="300" alt="Soil pot dashboard with a moisture check" />
 
-Open **Garden → My Towers** or **My Pots**. Select a tower to preview its day and night pump schedule and estimate energy use. Open a pot to change its soil checks and feeding dates. The [Grow walkthrough](docs/GROW.md) covers the demo, reminders and Java code. A physical pump timer is required for real automation.
+Open **Garden → My Towers** or **My Pots**. Select a tower to preview its day and night pump schedule and estimate energy use. Open a pot to change its soil checks and feeding dates. The [Grow walkthrough](Towerleaf/docs/GROW.md) covers the demo, reminders and Java code. A physical pump timer is required for real automation.
 
 ## Plant library
 
-Open **Plant** and try **Kangkung**, **空心菜**, or **Ipomoea aquatica**. Use **Add** to keep a card in **My plants**. Read the [Plant walkthrough](docs/PLANT.md) for the search logic, amounts, sources and a coding exercise. The [optional generative AI service](care-worker/README.md) requires a separate deployment.
+Open **Plant** and try **Kangkung**, **空心菜**, or **Ipomoea aquatica**. Use **Add** to keep a card in **My plants**. Read the [Plant walkthrough](Towerleaf/docs/PLANT.md) for the search logic, amounts, sources and a coding exercise. The [optional generative AI service](Towerleaf/care-worker/README.md) requires a separate deployment.
 
 Towerleaf 1.5 uses the application ID com.towerleaf.garden.search. It can coexist with the earlier Towerleaf demo. Garden records do not transfer. For ongoing use, build and consistently sign your own copy before storing important data.
 
@@ -55,7 +55,7 @@ Each tower has a shared reservoir. A temperature reading selects the saved amoun
 
 ## Build
 
-Open the folder containing settings.gradle in Android Studio. Use JDK 21 for Gradle, Android SDK Platform 36 and Build Tools 36.0.0. The Gradle wrapper downloads Gradle 8.11.1. The included Android Gradle plugin is 8.10.1. The app runs on Android 8.0 (API 26) or later.
+Open the inner [Towerleaf folder](Towerleaf/) in Android Studio. It contains the app and gradle folders. Run the commands below from that folder. Use JDK 21 for Gradle, Android SDK Platform 36 and Build Tools 36.0.0. The Gradle wrapper downloads Gradle 8.11.1. The included Android Gradle plugin is 8.10.1. The app runs on Android 8.0 (API 26) or later.
 
 On Windows, in PowerShell, run
 
@@ -101,7 +101,7 @@ Only active crops occupy slots. The database moves crops into harvest history in
 
 ## Credits
 
-Plant data and remote photos from [iNaturalist](https://www.inaturalist.org/). See [photo credits](docs/PHOTOS.md) and [care references](docs/PLANT.md). Weather by [Open-Meteo](https://open-meteo.com/), city data by [GeoNames](https://www.geonames.org/). DM Sans and Fraunces are bundled with their font licences under app/src/main/assets. The botanical artwork and the initial implementation were created with AI assistance.
+Plant data and remote photos from [iNaturalist](https://www.inaturalist.org/). See [photo credits](Towerleaf/docs/PHOTOS.md) and [care references](Towerleaf/docs/PLANT.md). Weather by [Open-Meteo](https://open-meteo.com/), city data by [GeoNames](https://www.geonames.org/). DM Sans and Fraunces are bundled with their font licences under app/src/main/assets. The botanical artwork and the initial implementation were created with AI assistance.
 
 ## Try a small extension
 
