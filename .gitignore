@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+*.iml
+local.properties
+build/
+*.jks
+*.keystore
+*.apk
+*.p12
+*.idsig
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
