@@ -1,0 +1,11 @@
+<resources>
+    <style name="Towerleaf" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#196348</item>
+        <item name="android:colorPrimary">#174938</item>
+        <item name="android:windowBackground">#F5F8F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F5F8F3</item>
+        <item name="android:navigationBarColor">#143E32</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="messages">
+        <item>"菜单"</item>
+        <item>"示例"</item>
+        <item>"花园"</item>
+        <item>"日常养护"</item>
+        <item>"收成"</item>
+        <item>"植物"</item>
+        <item>"花园概览"</item>
+        <item>"  · 示例花园"</item>
+        <item>"  · 我的花园"</item>
+        <item>"我的种植塔"</item>
+        <item>"我的花盆"</item>
+        <item>"示例植物和用量仅供练习。"</item>
+        <item>"打开我的花园"</item>
+        <item>"+ 添加种植塔"</item>
+        <item>"种植塔"</item>
+        <item>"植株"</item>
+        <item>"空位"</item>
+        <item>"待检查"</item>
+        <item>"全部  "</item>
+        <item>"有空位  "</item>
+        <item>"已满  "</item>
+        <item>"已满"</item>
+        <item>" 个空位"</item>
+        <item>"还没有植物"</item>
+        <item>" 个种植位已用"</item>
+        <item>"未设采收检查"</item>
+        <item>"查看 ›"</item>
+        <item>"添加第一座种植塔，每个种植孔算一个位置。"</item>
+        <item>"没有符合条件的种植塔。"</item>
+        <item>"今日养护"</item>
+        <item>"提醒"</item>
+        <item>"今日清单"</item>
+        <item>"提醒已关闭。请开启通知以接收每日和延后提醒。"</item>
+        <item>"每日提醒 · "</item>
+        <item>" · 当前花园"</item>
+        <item>"补水前检查水位线。"</item>
+        <item>"未设水量。请检查水箱。"</item>
+        <item>" 升计划补水量 · 先检查水位"</item>
+        <item>"   检查水箱水位"</item>
+        <item>"   检查营养液"</item>
+        <item>"种植塔内暂无作物。"</item>
+        <item>"采收检查"</item>
+        <item>"查看种植塔"</item>
+        <item>" · 花盆 · "</item>
+        <item>"查看花盆"</item>
+        <item>"未安排采收检查。"</item>
+        <item>"采收记录"</item>
+        <item>"已完成的采收会显示在这里。"</item>
+        <item>"‹ 返回"</item>
+        <item>"编辑"</item>
+        <item>" / "</item>
+        <item>" 个空位"</item>
+        <item>" · 示例"</item>
+        <item>"在种植物"</item>
+        <item>"种植"</item>
+        <item>"本批次自定义设置"</item>
+        <item>"已保存的养护设置"</item>
+        <item>"水量 · "</item>
+        <item>"\n肥料 · "</item>
+        <item>"采收"</item>
+        <item>"移除且不记录采收"</item>
+        <item>"+ 添加植物"</item>
+        <item>"种植塔已满"</item>
+        <item>"共用水箱"</item>
+        <item>"水箱检查 · "</item>
+        <item>"未设施肥计划"</item>
+        <item>"下次检查 "</item>
+        <item>" 于 "</item>
+        <item>"编辑养护计划"</item>
+        <item>"全部采收并清空种植塔"</item>
+        <item>"删除空塔"</item>
+        <item>"删除 "</item>
+        <item>"采收记录将保留。"</item>
+        <item>"删除"</item>
+        <item>"记录采收？"</item>
+        <item>"移除植物？"</item>
+        <item>"所有作物"</item>
+        <item>"\n腾出 "</item>
+        <item>" 个种植位 "</item>
+        <item>"并记录采收。"</item>
+        <item>"不记录采收。"</item>
+        <item>"移除"</item>
+        <item>" 个种植位已腾出"</item>
+        <item>"+ 新建种植塔"</item>
+        <item>"选择示例种植塔"</item>
+        <item>"选择种植塔"</item>
+        <item>"取消"</item>
+        <item>"种植塔名称"</item>
+        <item>"种植位总数"</item>
+        <item>"选择插图"</item>
+        <item>"绿叶菜"</item>
+        <item>"香草"</item>
+        <item>"红生菜"</item>
+        <item>"每株占一个位置。保存后添加植物。"</item>
+        <item>"添加种植塔"</item>
+        <item>"编辑种植塔"</item>
+        <item>"保存"</item>
+        <item>"请输入种植塔名称。"</item>
+        <item>"请换一个种植塔名称。"</item>
+        <item>"容量至少要满足现有的 "</item>
+        <item>" 株植物。"</item>
+        <item>"每个水箱共用一份计划。补水前先检查实际水位。"</item>
+        <item>"每日水箱检查"</item>
+        <item>"填写各温度范围内实测的补水量（升）。不确定可留空。"</item>
+        <item>"低于 25°C（升）"</item>
+        <item>"25°C 至低于 32°C（升）"</item>
+        <item>"32°C 及以上（升）"</item>
+        <item>"施肥计划可选。遵循产品标签，清空两栏可关闭营养检查。"</item>
+        <item>"肥料类型或产品"</item>
+        <item>"用量及单位"</item>
+        <item>"下次营养液检查"</item>
+        <item>"营养液检查时间"</item>
+        <item>"重复间隔（天）"</item>
+        <item>" 养护计划"</item>
+        <item>"请同时填写产品和用量。"</item>
+        <item>"设置天气"</item>
+        <item>"天气"</item>
+        <item>"按当地温度选择已保存的水量。手动读数 24 小时后失效。"</item>
+        <item>"温度 (°C)"</item>
+        <item>"也可搜索城市天气。搜索词及所选城市坐标将发送至 Open-Meteo。"</item>
+        <item>"城市或城镇"</item>
+        <item>"搜索地点"</item>
+        <item>"请输入城市或城镇。"</item>
+        <item>"花园天气"</item>
+        <item>"使用手动读数"</item>
+        <item>"请输入 −60 至 65°C 的温度。"</item>
+        <item>"手动"</item>
+        <item>"正在查询 Open-Meteo…"</item>
+        <item>"没有结果。请尝试附近城市。"</item>
+        <item>"选择地点"</item>
+        <item>"实时"</item>
+        <item>"天气已更新"</item>
+        <item>"天气暂不可用。请手动输入。"</item>
+        <item>"打开示例花园"</item>
+        <item>"每日提醒"</item>
+        <item>"新手指南"</item>
+        <item>"关于 Towerleaf"</item>
+        <item>"还原示例数据"</item>
+        <item>"示例花园"</item>
+        <item>"我的花园"</item>
+        <item>"种植塔和花盆"</item>
+        <item>"1. 打开我的花园，按种植孔数添加种植塔。\n\n2. 保存植物，种植时从列表选择。\n\n3. 检查水箱计划和水泵定时器。此应用无法控制水泵。\n\n4. 记录养护、土壤湿度检查和采收。"</item>
+        <item>"记录保存在本机。示例和个人花园分开存储，共用植物列表。清除数据或卸载会删除两者。\n\n提醒可选。天气由 Open-Meteo 提供，地点由 GeoNames 提供。未知名称发送至 iNaturalist 查询，照片由其图片服务提供。可选 AI 功能将植物编号和学名发送至你的 Worker。示例用量仅供演示。"</item>
+        <item>"还原示例？"</item>
+        <item>"仅替换示例花园，个人花园保持不变。"</item>
+        <item>"还原"</item>
+        <item>"确定"</item>
+        <item>"每日提醒会打开当前花园清单。延后检查的花盆会在两小时后提醒。Android 省电功能可能延迟通知。时间见日常养护。"</item>
+        <item>"每日通知"</item>
+        <item>"关闭提醒"</item>
+        <item>"提醒已关闭"</item>
+        <item>"启用"</item>
+        <item>"请在 Android 设置中开启 Towerleaf 通知。"</item>
+        <item>"每日提醒时间 "</item>
+        <item>"通知已关闭。仍可使用日常养护。"</item>
+        <item>"请输入整数，范围为 1 至 "</item>
+        <item>"输入 0 到 9999 升或留空。"</item>
+        <item>"请检查种植塔名称和容量。"</item>
+        <item>"断开 AI 养护？"</item>
+        <item>"已保存的估算会保留在本机。"</item>
+        <item>"断开"</item>
+        <item>"AI 养护"</item>
+        <item>"适用于 18 种内置养护指南以外的单一物种。请先部署 care-worker。仅向你的 Worker 发送已核实的学名和编号。可能产生费用。"</item>
+        <item>"你的 Worker HTTPS 地址"</item>
+        <item>"Worker 访问码"</item>
+        <item>"重建界面后连接失效。切勿输入账户密码或服务商的 API 密钥。"</item>
+        <item>"AI 已开启"</item>
+        <item>"新搜索已启用 AI 养护"</item>
+        <item>"输入俗名或学名。"</item>
+        <item>"输入植物名称"</item>
+        <item>"搜索"</item>
+        <item>"空心菜"</item>
+        <item>"生菜"</item>
+        <item>"罗勒"</item>
+        <item>"可离线查找 199 种植物。其他名称通过 iNaturalist 在线查询。"</item>
+        <item>"植物名无效。请试试空心菜或 Lactuca sativa。"</item>
+        <item>"正在核对植物名…"</item>
+        <item>"已找到植物。正在生成 AI 养护建议…"</item>
+        <item>"AI 暂不可用。仍可保存和编辑植物。"</item>
+        <item>"未找到此名称。请尝试其他写法或学名。"</item>
+        <item>"无法在线核实。请检查网络或搜索离线植物。"</item>
+        <item>"你要找的是 "</item>
+        <item>"搜索结果"</item>
+        <item>"选择匹配项"</item>
+        <item>"我的植物 ·  "</item>
+        <item>"添加植物以保存照片和养护笔记。两个花园共用此列表。"</item>
+        <item>"浏览作物"</item>
+        <item>"你的笔记"</item>
+        <item>"AI 估算 • 使用前请核实"</item>
+        <item>"已核实名称 • 添加笔记"</item>
+        <item>"养护指南"</item>
+        <item>"查看详情"</item>
+        <item>"删除此卡片和笔记？现有种植记录不变。"</item>
+        <item>"已保存 ✓"</item>
+        <item>"添加"</item>
+        <item>"返回种植"</item>
+        <item>"请先选择已保存的植物。"</item>
+        <item>" 座塔和 "</item>
+        <item>" 个花盆。更新后将按原始起始日期重新计算检查时间。共用水泵和水箱计划不变，其他花园不受影响。"</item>
+        <item>" 条记录使用自定义养护或不同起始阶段，将保留原设置。"</item>
+        <item>"更新现有种植记录？"</item>
+        <item>"仅限以后"</item>
+        <item>"更新现有记录"</item>
+        <item>"更改已保存"</item>
+        <item>" 已加入我的植物"</item>
+        <item>"关闭"</item>
+        <item>"暂无照片"</item>
+        <item>"AI 估算。使用前请向当地种植者或种植指南核实。"</item>
+        <item>"含你的修改。请再次确认用量。"</item>
+        <item>"选择已保存的植物"</item>
+        <item>"保存并选择"</item>
+        <item>"选择种植位置会先把此卡片保存至我的植物。"</item>
+        <item>"种在示例花园"</item>
+        <item>"种在我的花园"</item>
+        <item>"添加到塔"</item>
+        <item>"添加到花盆"</item>
+        <item>"土培花盆"</item>
+        <item>"适宜性 · "</item>
+        <item>"水培塔"</item>
+        <item>"用水量"</item>
+        <item>"施肥量"</item>
+        <item>"参考电导率 "</item>
+        <item>" mS/cm（俄克拉何马州立大学）。反映营养液浓度。"</item>
+        <item>"计算用量"</item>
+        <item>"时间参考"</item>
+        <item>"提醒"</item>
+        <item>"原估算 · "</item>
+        <item>"。时间因品种和环境而异。"</item>
+        <item>"在 iNaturalist 查看 ↗"</item>
+        <item>"没有可用的浏览器。"</item>
+        <item>" • 在此设置养护和采收时间。"</item>
+        <item>"显示名称"</item>
+        <item>"种植塔用水笔记"</item>
+        <item>"种植塔施肥笔记"</item>
+        <item>"采收参考笔记"</item>
+        <item>"编辑植物"</item>
+        <item>"请填写每一项，未知可填“不详”。"</item>
+        <item>"每项计算需填写两个数值。"</item>
+        <item>"填写一组或两组数据。水量按整座塔计算。"</item>
+        <item>"满水位（升）"</item>
+        <item>"水箱现有水量（升）"</item>
+        <item>"仅用于新配营养液。采用单一产品标签用量，先确认适用性。"</item>
+        <item>"新配溶液（升）"</item>
+        <item>"标签用量 (mL/L)"</item>
+        <item>"核对"</item>
+        <item>"至少填写一组。"</item>
+        <item>"肥料 · "</item>
+        <item>"用量计算 · "</item>
+        <item>"加入我的植物"</item>
+        <item>"已延后至 "</item>
+        <item>"今天检查土壤"</item>
+        <item>"检查土壤 "</item>
+        <item>"+ 添加花盆"</item>
+        <item>"花盆"</item>
+        <item>"土壤检查"</item>
+        <item>"施肥"</item>
+        <item>"你的第一个花盆"</item>
+        <item>"添加花盆或在植物详情中选择添加到花盆。在日常养护记录土壤检查。"</item>
+        <item>"浏览植物"</item>
+        <item>"暂无浇水记录"</item>
+        <item>"上次浇水 "</item>
+        <item>"浇水前先摸摸土壤。"</item>
+        <item>" 你的用量 · "</item>
+        <item>"已浇水"</item>
+        <item>"仍湿润"</item>
+        <item>"明天再检查"</item>
+        <item>"2 小时后提醒"</item>
+        <item>"已延后。请开启通知以接收提醒。"</item>
+        <item>"土壤检查已延后两小时"</item>
+        <item>"恢复检查"</item>
+        <item>"该施肥了 · "</item>
+        <item>"标记已施肥"</item>
+        <item>"该检查采收了 · "</item>
+        <item>"采收检查 · "</item>
+        <item>"查看花盆"</item>
+        <item>"花盆养护"</item>
+        <item>"今天没有花盆检查。"</item>
+        <item>"种植于 "</item>
+        <item>"花盆大小 · "</item>
+        <item>"土壤 · "</item>
+        <item>"检查间隔 "</item>
+        <item>" 天。浇水后按此间隔检查，若仍湿润，明天再检查。"</item>
+        <item>"上次浇水 · "</item>
+        <item>"暂无记录"</item>
+        <item>"\n下次检查 "</item>
+        <item>" · 每 "</item>
+        <item>" 天"</item>
+        <item>"上次施肥 · "</item>
+        <item>"采收 · "</item>
+        <item>"记录本次浇水"</item>
+        <item>"采收植物"</item>
+        <item>"删除花盆"</item>
+        <item>"花盆详情"</item>
+        <item>"采收 "</item>
+        <item>"记录一株采收并将此花盆移出养护列表。"</item>
+        <item>"移除花盆及养护计划，不记录采收。"</item>
+        <item>" / 天"</item>
+        <item>"水泵 ·  "</item>
+        <item>"水泵计划已关闭"</item>
+        <item>"24 小时计划，绿色为开启，深色标记为当前时间"</item>
+        <item>"水泵计划"</item>
+        <item>"计划已关闭"</item>
+        <item>"输入水泵定时器设置以预览每日循环。"</item>
+        <item>"开"</item>
+        <item>"关"</item>
+        <item>"未种植"</item>
+        <item>"最新 · "</item>
+        <item>" · 天数 "</item>
+        <item>"计划 "</item>
+        <item>" · 剩余 "</item>
+        <item>" 分钟"</item>
+        <item>"绿色表示开启 · 标线表示现在"</item>
+        <item>"白天"</item>
+        <item>"夜间"</item>
+        <item>" 千瓦时 / 天"</item>
+        <item>"幼苗计划 · 天数 "</item>
+        <item>" · 检查根系和定时器。"</item>
+        <item>" · 第一周后检查。"</item>
+        <item>"仅显示计划。请另行设置实体定时器，并检查种植塔水流。"</item>
+        <item>"编辑水泵计划"</item>
+        <item>"设置水泵计划"</item>
+        <item>"关闭预览"</item>
+        <item>"高温时检查裸露的根系和水箱。"</item>
+        <item>"维护间隔"</item>
+        <item>"分开 / "</item>
+        <item>"分关"</item>
+        <item>"选择定时方案"</item>
+        <item>"标准 · 每天 7 小时"</item>
+        <item>"烈日 · 每天 9 小时"</item>
+        <item>"幼苗 · 每天 6 小时"</item>
+        <item>"自定义 · 设置时间和循环"</item>
+        <item>"每个时段均从开启开始。进入下一时段时重新循环。请遵循设备说明。"</item>
+        <item>"白天开始"</item>
+        <item>"白天开启（分钟）"</item>
+        <item>"白天关闭（分钟）"</item>
+        <item>"夜间开始"</item>
+        <item>"夜间开启（分钟）"</item>
+        <item>"夜间关闭（分钟）"</item>
+        <item>" 为每日运行时长。选择自定义可修改时间。"</item>
+        <item>"水泵功率 W（可选）"</item>
+        <item>" 计划"</item>
+        <item>"每天检查水泵流量和水位。其他间隔按天设置，留空可关闭该任务。"</item>
+        <item>" （天）"</item>
+        <item>"维护"</item>
+        <item>"检查幼苗计划"</item>
+        <item>"检查采收"</item>
+        <item>"示例花园 · 每盆一株"</item>
+        <item>"我的花园 · 每盆一株"</item>
+        <item>"示例塔"</item>
+        <item>"我的种植塔"</item>
+        <item>"花盆名称"</item>
+        <item>"已保存的植物"</item>
+        <item>"种植日期"</item>
+        <item>"添加花盆"</item>
+        <item>"编辑花盆"</item>
+        <item>"添加植物"</item>
+        <item>"编辑植物"</item>
+        <item>"植株数量"</item>
+        <item>"最多 "</item>
+        <item>"花盆大小和单位"</item>
+        <item>"土壤或栽培基质"</item>
+        <item>"位置"</item>
+        <item>"室外"</item>
+        <item>"室内"</item>
+        <item>"笔记"</item>
+        <item>"使用已保存的养护设置"</item>
+        <item>"更改仅适用于此批次。共用水泵和施肥计划请在种植塔中设置。"</item>
+        <item>"用水笔记"</item>
+        <item>"施肥笔记"</item>
+        <item>"最早采收（天）"</item>
+        <item>"最晚采收（天）"</item>
+        <item>"两项留空即可关闭采收提醒。"</item>
+        <item>"选择已保存的植物来替换自定义养护。"</item>
+        <item>"选择植物"</item>
+        <item>" 日期"</item>
+        <item>"搜索我的植物"</item>
+        <item>"常用名或学名"</item>
+        <item>"尚未保存植物。请先添加到植物库。"</item>
+        <item>"没有匹配的已保存植物。"</item>
+        <item>"+ 添加新植物"</item>
+        <item>"请输入植株数量。"</item>
+        <item>"请输入 1–"</item>
+        <item>" 株。仅剩 "</item>
+        <item>" 个空位。"</item>
+        <item>"种植塔将满"</item>
+        <item>" 个剩余位置"</item>
+        <item>"请选择今天或更早的日期。"</item>
+        <item>"选择已保存的植物以载入养护和采收信息。"</item>
+        <item>"现有种植记录 · 选择已保存植物以关联养护，否则保留原计划。"</item>
+        <item>"未设采收提醒"</item>
+        <item>"预计采收"</item>
+        <item>"未保存生长天数。可以先种植，暂不设置采收提醒。"</item>
+        <item>"首次检查 · "</item>
+        <item>"已标记为不适合土培花盆。"</item>
+        <item>"更换物种会重置本盆的浇水和施肥记录。"</item>
+        <item>"种植塔水泵 · "</item>
+        <item>"未设定时器"</item>
+        <item>"编辑植物信息"</item>
+        <item>"请检查种植日期。"</item>
+        <item>"请选择已保存的植物。"</item>
+        <item>"采收提醒"</item>
+        <item>"仅按以下天数计算日期。两栏留空可关闭提醒。填入相同天数可设单一日期。"</item>
+        <item>"起算阶段"</item>
+        <item>"土培养护"</item>
+        <item>"花盆适宜性"</item>
+        <item>"浇水后土壤检查间隔（天）"</item>
+        <item>"土培水量及单位（可选）"</item>
+        <item>"土培肥料和标签用量（可选）"</item>
+        <item>"施肥间隔（天）"</item>
+        <item>"种植塔偏好"</item>
+        <item>"种植塔适宜性"</item>
+        <item>"首选水泵计划"</item>
+        <item>"请检查水泵流量、水位及采收时间。"</item>
+        <item>"检查土壤 · "</item>
+        <item>" 和 "</item>
+        <item>" 个其他花盆。"</item>
+        <item>" 也请检查种植塔养护。"</item>
+        <item>"该检查土壤了"</item>
+        <item>"示例花园检查"</item>
+        <item>"该检查花园了"</item>
+        <item>"请检查植物名称、数量和日期。"</item>
+        <item>"最多可用 "</item>
+        <item>" 个位置。"</item>
+        <item>"可种植"</item>
+        <item>"该检查采收了"</item>
+        <item>"距采收 "</item>
+        <item>" 天"</item>
+        <item>"种植"</item>
+        <item>"播种"</item>
+        <item>"移栽"</item>
+        <item>"待确认"</item>
+        <item>"适合"</item>
+        <item>"不适合"</item>
+        <item>"使用种植塔定时器"</item>
+        <item>"标准"</item>
+        <item>"烈日"</item>
+        <item>"幼苗"</item>
+        <item>"自定义"</item>
+        <item>"请输入有效的采收范围或将两栏留空。"</item>
+        <item>"养护间隔须为 1 至 365 天。"</item>
+        <item>" 天，起算于 "</item>
+        <item>"未设采收日期"</item>
+        <item>"水分检查间隔 "</item>
+        <item>" （浇水后）。\n水量 · "</item>
+        <item>"先检查土壤。未设水量。"</item>
+        <item>"未设施肥提醒"</item>
+        <item>" 每 "</item>
+        <item>"未安排采收检查"</item>
+        <item>"已标记为不适合种植塔。 "</item>
+        <item>"首选水泵计划与此塔不同。 "</item>
+        <item>"电导率范围不兼容的植物为 "</item>
+        <item>"混种塔。请确认所有作物可以共用水泵和营养液。 "</item>
+        <item>"共用肥料 · "</item>
+        <item>"共用设置保持不变。"</item>
+        <item>"测量当前水位与满水位之间的水量差。"</item>
+        <item>"新配营养液时请遵循产品标签。"</item>
+        <item>"尚无可靠采收时间。请确认品种或添加笔记。"</item>
+        <item>"无法读取植物记录"</item>
+        <item>"请检查满水位和当前水量。"</item>
+        <item>" 升补水量，满水位 "</item>
+        <item>" 升，当前水量 "</item>
+        <item>" 升。使用前请重新检查。"</item>
+        <item>"请输入新配溶液量和标签用量。"</item>
+        <item>" 毫升用于 "</item>
+        <item>" 升新溶液，用量为 "</item>
+        <item>" 毫升/升。不可用作补水剂量。"</item>
+        <item>"检查水泵和水流"</item>
+        <item>"检查根系"</item>
+        <item>"检查 pH 和 EC"</item>
+        <item>"清洗水箱"</item>
+        <item>"白天须早于夜间开始。"</item>
+        <item>"每个间隔须为 1 到 720 分钟。"</item>
+        <item>"每个时段都必须包含开启和关闭时间。"</item>
+        <item>"请检查水泵功率。"</item>
+        <item>" 小时"</item>
+        <item>"请输入花盆名称并选择植物。"</item>
+        <item>"请检查种植和养护日期。"</item>
+        <item>"请重新打开此花盆。"</item>
+        <item>"请选择其他花盆名称。"</item>
+        <item>"花盆 · "</item>
+        <item>"奶油生菜"</item>
+        <item>"甜罗勒"</item>
+        <item>"红橡叶生菜"</item>
+        <item>"厨房窗台"</item>
+        <item>"营养土"</item>
+        <item>"转向光源。"</item>
+        <item>"阳台"</item>
+        <item>"辣椒"</item>
+        <item>"示例盆栽肥料"</item>
+        <item>"种植塔 0"</item>
+        <item>"示例营养液 A + B"</item>
+        <item>"各 5 毫升（示例）"</item>
+        <item>"容量必须足够容纳现有植物。"</item>
+        <item>"位置不足。"</item>
+        <item>"植物列表已更改。请重新打开种植塔。"</item>
+        <item>"暂无可靠的种植塔方案。设置水量前请确认适合水培。"</item>
+        <item>"暂无可靠用量。适用时请填写产品说明。"</item>
+        <item>"语言"</item>
+        <item>"应用语言"</item>
+        <item>"请输入 Worker HTTPS 地址和 24–64 位访问码。"</item>
+        <item>"种植日期"</item>
+        <item>"播种日期"</item>
+        <item>"移栽日期"</item>
+        <item>"种植塔 01"</item>
+        <item>"种植塔 02"</item>
+        <item>"种植塔 03"</item>
+        <item>" 天"</item>
+        <item>"生菜"</item>
+        <item>"移栽后 25–35 天"</item>
+        <item>"3–4 周后检查叶片（香草估算）"</item>
+        <item>"空心菜"</item>
+        <item>"播种后 21–30 天"</item>
+        <item>"苋菜"</item>
+        <item>"播种后 26–30 天（苋菜估算）"</item>
+        <item>"小白菜"</item>
+        <item>"依品种而定，35–60 天"</item>
+        <item>"菠菜"</item>
+        <item>"水培试验约 42 天"</item>
+        <item>"番茄"</item>
+        <item>"移栽后 60–75 天"</item>
+        <item>"移栽后 72–90 天"</item>
+        <item>"黄瓜"</item>
+        <item>"播种后 45–60 天（园艺估算）"</item>
+        <item>"欧芹"</item>
+        <item>"水培试验 49–84 天"</item>
+        <item>"香菜"</item>
+        <item>"株高达 10–15 厘米时检查叶片"</item>
+        <item>"小萝卜"</item>
+        <item>"播种后 28–40 天（园艺估算）"</item>
+        <item>"四季豆"</item>
+        <item>"矮生品种播种后 54–65 天"</item>
+        <item>"秋葵"</item>
+        <item>"移栽后 50–60 天"</item>
+        <item>"茄子"</item>
+        <item>"移栽后 55–80 天"</item>
+        <item>"芹菜"</item>
+        <item>"100–120 天（园艺估算）"</item>
+        <item>"留兰香"</item>
+        <item>"开花前采摘成熟叶片"</item>
+        <item>"豌豆"</item>
+        <item>"播种后 50–65 天（园艺估算）"</item>
+        <item>"相关植物"</item>
+    </string-array>
+</resources>

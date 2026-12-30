@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="messages">
+        <item>"Menu"</item>
+        <item>"Contoh"</item>
+        <item>"Kebun"</item>
+        <item>"Penjagaan"</item>
+        <item>"Tuaian"</item>
+        <item>"Tanaman"</item>
+        <item>"Ringkasan kebun"</item>
+        <item>"  · Kebun demo"</item>
+        <item>"  · Kebun saya"</item>
+        <item>"Menara saya"</item>
+        <item>"Pasu saya"</item>
+        <item>"Tanaman dan kuantiti contoh untuk latihan sahaja."</item>
+        <item>"Buka kebun saya"</item>
+        <item>"+ Menara"</item>
+        <item>"Menara"</item>
+        <item>"Pokok"</item>
+        <item>"Kosong"</item>
+        <item>"Perlu semak"</item>
+        <item>"Semua  "</item>
+        <item>"Ada ruang  "</item>
+        <item>"Penuh  "</item>
+        <item>"Penuh"</item>
+        <item>" kosong"</item>
+        <item>"Belum ada tanaman"</item>
+        <item>" petak diisi"</item>
+        <item>"Tiada semakan tuaian"</item>
+        <item>"Lihat ›"</item>
+        <item>"Tambah menara pertama. Kira satu petak bagi setiap lubang tanaman."</item>
+        <item>"Tiada menara sepadan."</item>
+        <item>"Penjagaan hari ini"</item>
+        <item>"Peringatan"</item>
+        <item>"Senarai tugas hari ini"</item>
+        <item>"Peringatan dimatikan. Aktifkan pemberitahuan untuk semakan harian dan tertunda."</item>
+        <item>"Peringatan harian · "</item>
+        <item>" · Untuk kebun aktif"</item>
+        <item>"Semak paras air sebelum menambah air."</item>
+        <item>"Isipadu belum ditetapkan. Semak tangki."</item>
+        <item>" L dirancang · Semak paras dahulu"</item>
+        <item>"   Semak paras air tangki"</item>
+        <item>"   Semak nutrien"</item>
+        <item>"Tiada tanaman aktif dalam menara."</item>
+        <item>"Semakan tuaian"</item>
+        <item>"Semak menara"</item>
+        <item>" · Pasu · "</item>
+        <item>"Semak pasu"</item>
+        <item>"Tiada semakan tuaian dijadualkan."</item>
+        <item>"Sejarah tuaian"</item>
+        <item>"Tuaian yang selesai akan dipaparkan di sini."</item>
+        <item>"‹ Kembali"</item>
+        <item>"Edit"</item>
+        <item>" daripada "</item>
+        <item>" petak kosong"</item>
+        <item>" · Demo"</item>
+        <item>"Tanaman di sini"</item>
+        <item>"Ditanam"</item>
+        <item>"Tetapan khas kelompok"</item>
+        <item>"Penjagaan tersimpan"</item>
+        <item>"Air · "</item>
+        <item>"\nBaja · "</item>
+        <item>"Tuai"</item>
+        <item>"Buang tanpa menuai"</item>
+        <item>"+ Tambah tanaman"</item>
+        <item>"Menara penuh"</item>
+        <item>"Tangki bersama"</item>
+        <item>"Semakan tangki · "</item>
+        <item>"Tiada jadual baja"</item>
+        <item>"Semakan seterusnya "</item>
+        <item>" pada "</item>
+        <item>"Edit jadual penjagaan"</item>
+        <item>"Tuai semua dan kosongkan menara"</item>
+        <item>"Padam menara kosong"</item>
+        <item>"Padam "</item>
+        <item>"Sejarah tuaian dikekalkan."</item>
+        <item>"Padam"</item>
+        <item>"Rekod tuaian?"</item>
+        <item>"Buang tanaman?"</item>
+        <item>"Semua tanaman"</item>
+        <item>"\nPetak dikosongkan · "</item>
+        <item>" petak "</item>
+        <item>"dan tuaian direkodkan."</item>
+        <item>"tanpa rekod tuaian."</item>
+        <item>"Buang"</item>
+        <item>" petak dikosongkan"</item>
+        <item>"+ Cipta menara"</item>
+        <item>"Pilih menara demo"</item>
+        <item>"Pilih menara"</item>
+        <item>"Batal"</item>
+        <item>"Nama menara"</item>
+        <item>"Jumlah petak tanaman"</item>
+        <item>"Pilih ilustrasi"</item>
+        <item>"Sayuran daun"</item>
+        <item>"Herba"</item>
+        <item>"Salad merah"</item>
+        <item>"Satu petak untuk satu pokok. Tambah tanaman selepas disimpan."</item>
+        <item>"Tambah menara"</item>
+        <item>"Edit menara"</item>
+        <item>"Simpan"</item>
+        <item>"Masukkan nama menara."</item>
+        <item>"Pilih nama menara lain."</item>
+        <item>"Kapasiti minimum untuk tanaman sedia ada ialah "</item>
+        <item>" pokok."</item>
+        <item>"Satu jadual bagi setiap tangki. Semak paras sebenar sebelum menambah air."</item>
+        <item>"Semakan tangki harian"</item>
+        <item>"Masukkan isipadu tambahan yang diukur dalam liter bagi setiap julat suhu. Kosongkan jika tidak pasti."</item>
+        <item>"Bawah 25°C (L)"</item>
+        <item>"25°C hingga bawah 32°C (L)"</item>
+        <item>"32°C ke atas (L)"</item>
+        <item>"Jadual baja pilihan. Ikut label produk. Kosongkan kedua-dua ruangan untuk mematikan semakan nutrien."</item>
+        <item>"Jenis atau produk baja"</item>
+        <item>"Kuantiti termasuk unit"</item>
+        <item>"Semakan nutrien seterusnya"</item>
+        <item>"Masa semakan nutrien"</item>
+        <item>"Ulang setiap (hari)"</item>
+        <item>" jadual penjagaan"</item>
+        <item>"Masukkan produk dan kuantiti."</item>
+        <item>"Tetapkan cuaca"</item>
+        <item>"Cuaca"</item>
+        <item>"Suhu tempatan menentukan isipadu tersimpan. Bacaan manual luput selepas 24 jam."</item>
+        <item>"Suhu (°C)"</item>
+        <item>"Atau cari cuaca bandar. Carian dan koordinat bandar dihantar ke Open-Meteo."</item>
+        <item>"Bandar atau pekan"</item>
+        <item>"Cari lokasi"</item>
+        <item>"Masukkan bandar atau pekan."</item>
+        <item>"Cuaca kebun"</item>
+        <item>"Guna bacaan manual"</item>
+        <item>"Masukkan suhu −60 hingga 65°C."</item>
+        <item>"Manual"</item>
+        <item>"Menyemak Open-Meteo…"</item>
+        <item>"Tiada hasil. Cuba bandar berdekatan."</item>
+        <item>"Pilih lokasi"</item>
+        <item>"Semasa"</item>
+        <item>"Cuaca dikemas kini"</item>
+        <item>"Cuaca tidak tersedia. Masukkan bacaan manual."</item>
+        <item>"Buka kebun demo"</item>
+        <item>"Peringatan harian"</item>
+        <item>"Panduan pemula"</item>
+        <item>"Tentang Towerleaf"</item>
+        <item>"Pulihkan data demo"</item>
+        <item>"Kebun demo"</item>
+        <item>"Kebun saya"</item>
+        <item>"Menara dan pasu"</item>
+        <item>"1. Buka Kebun saya dan tambah menara mengikut jumlah petak.\n\n2. Simpan tanaman dan pilihnya semasa menanam.\n\n3. Semak jadual tangki dan pemasa pam. Aplikasi ini tidak mengawal pam.\n\n4. Catat penjagaan, kelembapan tanah dan tuaian."</item>
+        <item>"Rekod disimpan pada peranti. Kebun demo dan peribadi berasingan tetapi berkongsi senarai tanaman. Nyahpasang atau padam data akan membuang kedua-duanya.\n\nPeringatan adalah pilihan. Cuaca oleh Open-Meteo dan lokasi oleh GeoNames. Nama yang tidak dikenali dihantar ke iNaturalist. Foto dimuat turun daripada penyedia imejnya. AI pilihan menghantar ID dan nama saintifik kepada Worker anda. Kuantiti demo hanya contoh."</item>
+        <item>"Pulihkan contoh?"</item>
+        <item>"Ganti kebun demo sahaja. Kebun anda tidak berubah."</item>
+        <item>"Pulihkan"</item>
+        <item>"OK"</item>
+        <item>"Peringatan harian untuk kebun aktif. Semakan pasu yang ditunda diingatkan selepas dua jam. Android mungkin melambatkan pemberitahuan. Lihat masa di Penjagaan."</item>
+        <item>"Pemberitahuan harian"</item>
+        <item>"Matikan peringatan"</item>
+        <item>"Peringatan dimatikan"</item>
+        <item>"Aktifkan"</item>
+        <item>"Aktifkan pemberitahuan Towerleaf dalam tetapan Android."</item>
+        <item>"Peringatan harian pada "</item>
+        <item>"Pemberitahuan dimatikan. Penjagaan masih boleh digunakan."</item>
+        <item>"Masukkan nombor bulat dari 1 hingga "</item>
+        <item>"Masukkan 0 hingga 9999 liter atau kosongkan."</item>
+        <item>"Semak nama dan kapasiti menara."</item>
+        <item>"Putuskan sambungan AI?"</item>
+        <item>"Anggaran tersimpan kekal pada peranti ini."</item>
+        <item>"Putuskan"</item>
+        <item>"Jagaan AI"</item>
+        <item>"Pilihan untuk spesies di luar 18 panduan penjagaan. Sediakan care-worker dahulu. Hanya nama saintifik dan ID dihantar kepada Worker anda. Caj mungkin dikenakan."</item>
+        <item>"URL HTTPS Worker anda"</item>
+        <item>"Kod akses Worker"</item>
+        <item>"Sambungan tamat apabila skrin dicipta semula. Jangan masukkan kata laluan akaun atau kunci API pembekal."</item>
+        <item>"AI aktif"</item>
+        <item>"Jagaan AI aktif untuk carian baharu"</item>
+        <item>"Cari nama tempatan atau nama saintifik."</item>
+        <item>"Nama tanaman"</item>
+        <item>"Cari"</item>
+        <item>"Kangkung"</item>
+        <item>"Selada"</item>
+        <item>"Selasih"</item>
+        <item>"199 tanaman luar talian • Nama lain disemak melalui iNaturalist."</item>
+        <item>"Nama tidak sah. Cuba kangkung atau Lactuca sativa."</item>
+        <item>"Menyemak nama tanaman…"</item>
+        <item>"Tanaman ditemui. Menyediakan nota AI…"</item>
+        <item>"AI tidak tersedia. Anda masih boleh simpan dan edit tanaman."</item>
+        <item>"Nama ini tidak ditemui. Cuba ejaan lain atau nama saintifik."</item>
+        <item>"Nama tidak dapat disahkan. Semak internet atau cuba tanaman luar talian."</item>
+        <item>"Adakah maksud anda "</item>
+        <item>"Hasil carian"</item>
+        <item>"Pilih padanan"</item>
+        <item>"Tanaman saya ·  "</item>
+        <item>"Tambah tanaman untuk menyimpan foto dan nota. Senarai dikongsi antara kedua-dua kebun."</item>
+        <item>"Terokai tanaman"</item>
+        <item>"Nota anda"</item>
+        <item>"Anggaran AI • Semak dahulu"</item>
+        <item>"Disahkan • Tambah nota"</item>
+        <item>"Panduan penjagaan"</item>
+        <item>"Butiran"</item>
+        <item>"Padam kad dan nota ini? Tanaman sedia ada tidak berubah."</item>
+        <item>"Disimpan ✓"</item>
+        <item>"Tambah"</item>
+        <item>"Kembali menanam"</item>
+        <item>"Pilih tanaman tersimpan dahulu."</item>
+        <item>" menara dan "</item>
+        <item>" pasu. Tarikh semakan dikira semula daripada tarikh mula. Pelan pam dan tangki tidak berubah. Kebun lain tidak terjejas."</item>
+        <item>" tanaman kekal dengan tetapan khas atau peringkat mula berbeza."</item>
+        <item>"Kemas kini tanaman sedia ada?"</item>
+        <item>"Baharu sahaja"</item>
+        <item>"Kemas kini"</item>
+        <item>"Perubahan disimpan"</item>
+        <item>" ditambah ke Tanaman saya"</item>
+        <item>"Tutup"</item>
+        <item>"Foto tiada"</item>
+        <item>"Anggaran AI. Semak dengan penanam tempatan atau panduan tanaman dahulu."</item>
+        <item>"Termasuk suntingan anda. Semak semula kuantiti."</item>
+        <item>"Pilih tanaman tersimpan"</item>
+        <item>"Simpan dan pilih"</item>
+        <item>"Memilih destinasi akan menyimpan kad ini dalam Tanaman saya dahulu."</item>
+        <item>"Tanam di kebun demo"</item>
+        <item>"Tanam di kebun saya"</item>
+        <item>"Ke menara"</item>
+        <item>"Ke pasu"</item>
+        <item>"Pasu tanah"</item>
+        <item>"Kesesuaian · "</item>
+        <item>"Menara hidroponik"</item>
+        <item>"Kuantiti air"</item>
+        <item>"Kuantiti baja"</item>
+        <item>"EC rujukan "</item>
+        <item>" mS/cm (Oklahoma State). Menunjukkan kepekatan larutan nutrien."</item>
+        <item>"Kira kuantiti"</item>
+        <item>"Rujukan masa"</item>
+        <item>"Peringatan"</item>
+        <item>"Anggaran asal · "</item>
+        <item>". Tempoh bergantung pada varieti dan keadaan."</item>
+        <item>"Lihat di iNaturalist ↗"</item>
+        <item>"Pelayar tidak tersedia."</item>
+        <item>" • Tetapkan penjagaan dan masa tuaian di sini."</item>
+        <item>"Nama paparan"</item>
+        <item>"Nota air menara"</item>
+        <item>"Nota baja menara"</item>
+        <item>"Nota rujukan tuaian"</item>
+        <item>"Edit tanaman"</item>
+        <item>"Isi setiap ruangan atau tulis Tidak diketahui."</item>
+        <item>"Lengkapkan kedua-dua ruangan untuk setiap pengiraan."</item>
+        <item>"Lengkapkan satu atau kedua-dua pasangan. Air diukur untuk seluruh menara."</item>
+        <item>"Paras penuh (L)"</item>
+        <item>"Air dalam tangki (L)"</item>
+        <item>"Untuk bancuhan baharu sahaja. Ikut kadar label satu produk. Semak kesesuaian dahulu."</item>
+        <item>"Bancuhan baharu (L)"</item>
+        <item>"Kadar label (mL/L)"</item>
+        <item>"Semak"</item>
+        <item>"Lengkapkan sekurang-kurangnya satu pasangan."</item>
+        <item>"Baja · "</item>
+        <item>"Kuantiti untuk "</item>
+        <item>"Tambah ke Tanaman saya"</item>
+        <item>"Ditunda hingga "</item>
+        <item>"Semak tanah hari ini"</item>
+        <item>"Semak tanah "</item>
+        <item>"+ Pasu"</item>
+        <item>"Pasu"</item>
+        <item>"Tanah"</item>
+        <item>"Baja"</item>
+        <item>"Pasu pertama anda"</item>
+        <item>"Tambah pasu atau pilih Ke pasu pada kad tanaman. Catat semakan tanah di Penjagaan."</item>
+        <item>"Lihat tanaman"</item>
+        <item>"Belum disiram"</item>
+        <item>"Kali terakhir disiram "</item>
+        <item>"Periksa kelembapan tanah sebelum menyiram."</item>
+        <item>" Kuantiti anda · "</item>
+        <item>"Disiram"</item>
+        <item>"Masih lembap"</item>
+        <item>"Semak lagi esok"</item>
+        <item>"Ingatkan lagi · 2 jam"</item>
+        <item>"Ditunda. Aktifkan pemberitahuan untuk peringatan."</item>
+        <item>"Semakan tanah ditunda dua jam"</item>
+        <item>"Sambung semakan"</item>
+        <item>"Masa membaja · "</item>
+        <item>"Sudah dibaja"</item>
+        <item>"Semakan tuaian tiba · "</item>
+        <item>"Semakan tuaian · "</item>
+        <item>"Lihat pasu"</item>
+        <item>"Penjagaan pasu"</item>
+        <item>"Tiada semakan pasu hari ini."</item>
+        <item>"Ditanam "</item>
+        <item>"Saiz pasu · "</item>
+        <item>"Tanah · "</item>
+        <item>"Semak setiap "</item>
+        <item>" hari selepas disiram. Jika masih lembap, semak esok."</item>
+        <item>"Kali terakhir disiram · "</item>
+        <item>"Tiada rekod"</item>
+        <item>"\nSemakan seterusnya "</item>
+        <item>" · Setiap "</item>
+        <item>" hari"</item>
+        <item>"Kali terakhir dibaja · "</item>
+        <item>"Tuaian · "</item>
+        <item>"Rekod siraman sekarang"</item>
+        <item>"Tuai tanaman"</item>
+        <item>"Padam pasu"</item>
+        <item>"Butiran pasu"</item>
+        <item>"Tuai "</item>
+        <item>"Rekod satu pokok dalam Tuaian dan keluarkan pasu ini daripada penjagaan."</item>
+        <item>"Buang pasu dan jadual penjagaan tanpa merekod tuaian."</item>
+        <item>" / hari"</item>
+        <item>"Pam ·  "</item>
+        <item>"Jadual pam dimatikan"</item>
+        <item>"Jadual 24 jam, hijau untuk hidup, penanda gelap untuk masa kini"</item>
+        <item>"Jadual pam"</item>
+        <item>"Jadual dimatikan"</item>
+        <item>"Masukkan tetapan pemasa pam untuk melihat kitaran harian."</item>
+        <item>"HIDUP"</item>
+        <item>"MATI"</item>
+        <item>"Tiada tanaman"</item>
+        <item>"Terbaharu · "</item>
+        <item>" · Hari "</item>
+        <item>"Dijadualkan "</item>
+        <item>" · dalam "</item>
+        <item>" min"</item>
+        <item>"Hijau = hidup · Penanda = sekarang"</item>
+        <item>"Siang"</item>
+        <item>"Malam"</item>
+        <item>" kWh / hari"</item>
+        <item>"Pelan anak benih · Hari "</item>
+        <item>" · Periksa akar dan semak pemasa."</item>
+        <item>" · Semak selepas minggu pertama."</item>
+        <item>"Jadual sahaja. Tetapkan pemasa fizikal dan semak aliran di menara."</item>
+        <item>"Edit jadual pam"</item>
+        <item>"Tetapkan jadual pam"</item>
+        <item>"Matikan pratonton"</item>
+        <item>"Periksa akar terdedah dan tangki semasa panas."</item>
+        <item>"Sela penyelenggaraan"</item>
+        <item>"min hidup / "</item>
+        <item>"min mati"</item>
+        <item>"Pilih pelan pemasa"</item>
+        <item>"Biasa · 7 jam/hari"</item>
+        <item>"Panas terik · 9 jam/hari"</item>
+        <item>"Anak benih · 6 jam/hari"</item>
+        <item>"Tersuai · Tetapkan masa dan kitaran"</item>
+        <item>"Setiap tempoh bermula dengan pam hidup. Kitaran bermula semula pada tempoh berikutnya. Ikut arahan peralatan."</item>
+        <item>"Siang bermula"</item>
+        <item>"Siang hidup (min)"</item>
+        <item>"Siang mati (min)"</item>
+        <item>"Malam bermula"</item>
+        <item>"Malam hidup (min)"</item>
+        <item>"Malam mati (min)"</item>
+        <item>" sehari. Pilih Tersuai untuk mengubah masa."</item>
+        <item>"Kuasa pam dalam W (pilihan)"</item>
+        <item>" pelan"</item>
+        <item>"Semak aliran pam dan paras tangki setiap hari. Tetapkan sela lain dalam hari. Kosongkan untuk mematikan tugas."</item>
+        <item>" (hari)"</item>
+        <item>"Penyelenggaraan"</item>
+        <item>"Semak pelan anak benih"</item>
+        <item>"Semak tuaian"</item>
+        <item>"Kebun demo · Satu pokok setiap pasu"</item>
+        <item>"Kebun saya · Satu pokok setiap pasu"</item>
+        <item>"Menara demo"</item>
+        <item>"Menara saya"</item>
+        <item>"Nama pasu"</item>
+        <item>"Tanaman tersimpan"</item>
+        <item>"Tarikh ditanam"</item>
+        <item>"Tambah pasu"</item>
+        <item>"Edit pasu"</item>
+        <item>"Tambah tanaman"</item>
+        <item>"Edit tanaman"</item>
+        <item>"Bilangan pokok"</item>
+        <item>"Maks. "</item>
+        <item>"Saiz pasu dengan unit"</item>
+        <item>"Tanah atau campuran pasu"</item>
+        <item>"Lokasi"</item>
+        <item>"Luar rumah"</item>
+        <item>"Dalam rumah"</item>
+        <item>"Nota"</item>
+        <item>"Guna tetapan penjagaan tersimpan"</item>
+        <item>"Perubahan hanya untuk kelompok ini. Ubah pelan pam dan baja bersama pada menara."</item>
+        <item>"Nota air"</item>
+        <item>"Nota baja"</item>
+        <item>"Tuaian paling awal (hari)"</item>
+        <item>"Tuaian paling lewat (hari)"</item>
+        <item>"Kosongkan kedua-duanya jika tidak mahu peringatan tuaian."</item>
+        <item>"Pilih tanaman tersimpan untuk menggantikan tetapan khas."</item>
+        <item>"Pilih tanaman"</item>
+        <item>" tarikh"</item>
+        <item>"Cari dalam Tanaman saya"</item>
+        <item>"Nama biasa atau saintifik"</item>
+        <item>"Tiada tanaman tersimpan. Tambah tanaman ke pustaka untuk teruskan."</item>
+        <item>"Tiada tanaman tersimpan yang sepadan."</item>
+        <item>"+ Tambah tanaman baharu"</item>
+        <item>"Masukkan bilangan pokok."</item>
+        <item>"Masukkan 1–"</item>
+        <item>" pokok. Hanya "</item>
+        <item>" petak kosong."</item>
+        <item>"Menara akan penuh"</item>
+        <item>" petak berbaki"</item>
+        <item>"Pilih hari ini atau tarikh lebih awal."</item>
+        <item>"Pilih tanaman tersimpan untuk memuatkan butiran penjagaan dan tuaian."</item>
+        <item>"Tanaman sedia ada · Pilih tanaman tersimpan untuk pautkan penjagaan atau kekalkan pelan semasa."</item>
+        <item>"Tiada peringatan tuaian"</item>
+        <item>"Anggaran tuaian"</item>
+        <item>"Tempoh belum disimpan. Anda boleh menanam tanpa peringatan tuaian."</item>
+        <item>"Semakan pertama · "</item>
+        <item>"Ditanda tidak sesuai untuk pasu tanah."</item>
+        <item>"Menukar spesies menetapkan semula rekod siraman dan baja pasu ini."</item>
+        <item>"Pam menara · "</item>
+        <item>"Pemasa belum ditetapkan"</item>
+        <item>"Edit maklumat tanaman"</item>
+        <item>"Semak tarikh penanaman."</item>
+        <item>"Pilih tanaman tersimpan."</item>
+        <item>"Peringatan tuaian"</item>
+        <item>"Tarikh dikira daripada bilangan hari ini sahaja. Kosongkan kedua-duanya untuk tiada peringatan. Guna nombor sama untuk satu tarikh."</item>
+        <item>"Kira dari"</item>
+        <item>"Penjagaan pasu tanah"</item>
+        <item>"Kesesuaian pasu"</item>
+        <item>"Sela semakan tanah selepas siraman (hari)"</item>
+        <item>"Kuantiti air untuk tanah dan unit (pilihan)"</item>
+        <item>"Baja tanah dan kuantiti pada label (pilihan)"</item>
+        <item>"Sela pembajaan (hari)"</item>
+        <item>"Pilihan menara"</item>
+        <item>"Kesesuaian menara"</item>
+        <item>"Pelan pam pilihan"</item>
+        <item>"Semak aliran pam, paras tangki dan tuaian."</item>
+        <item>"Semak tanah di "</item>
+        <item>" dan "</item>
+        <item>" pasu lagi."</item>
+        <item>" Semak juga penjagaan menara."</item>
+        <item>"Masa menyemak tanah"</item>
+        <item>"Semakan kebun demo"</item>
+        <item>"Masa menyemak kebun"</item>
+        <item>"Semak nama tanaman, bilangan dan tarikh."</item>
+        <item>"Bilangan petak maksimum "</item>
+        <item>" petak."</item>
+        <item>"Sedia ditanam"</item>
+        <item>"Masa semak tuaian"</item>
+        <item>"Tuaian dalam "</item>
+        <item>" hari"</item>
+        <item>"Penanaman"</item>
+        <item>"Semaian"</item>
+        <item>"Pemindahan"</item>
+        <item>"Belum disahkan"</item>
+        <item>"Sesuai"</item>
+        <item>"Tidak sesuai"</item>
+        <item>"Guna pemasa menara"</item>
+        <item>"Biasa"</item>
+        <item>"Panas terik"</item>
+        <item>"Anak benih"</item>
+        <item>"Tersuai"</item>
+        <item>"Masukkan julat tuaian yang sah atau kosongkan kedua-duanya."</item>
+        <item>"Sela penjagaan mestilah 1–365 hari."</item>
+        <item>" hari dari "</item>
+        <item>"Tiada tarikh tuaian"</item>
+        <item>"Semak kelembapan setiap "</item>
+        <item>" selepas menyiram.\nAir · "</item>
+        <item>"Semak tanah dahulu. Kuantiti belum disimpan."</item>
+        <item>"Tiada peringatan baja"</item>
+        <item>" setiap "</item>
+        <item>"Tiada semakan tuaian"</item>
+        <item>"Tidak sesuai untuk menara. "</item>
+        <item>"Pelan pam pilihan berbeza daripada menara ini. "</item>
+        <item>"Julat EC tidak bertindih dengan "</item>
+        <item>"Menara campuran. Semak sama ada semua tanaman boleh berkongsi pam dan nutrien. "</item>
+        <item>"Baja bersama · "</item>
+        <item>"Tetapan bersama tidak berubah."</item>
+        <item>"Ukur kekurangan air hingga paras penuh tangki."</item>
+        <item>"Ikut label produk untuk bancuhan baharu."</item>
+        <item>"Tempoh tuaian belum disahkan. Semak varieti atau tambah nota."</item>
+        <item>"Rekod tanaman tidak dapat dibaca"</item>
+        <item>"Semak paras penuh dan isipadu semasa tangki."</item>
+        <item>" L tambahan untuk paras penuh "</item>
+        <item>" L pada isipadu semasa "</item>
+        <item>" L. Semak semula sebelum guna."</item>
+        <item>"Masukkan isipadu bancuhan baharu dan kadar label."</item>
+        <item>" mL untuk "</item>
+        <item>" L bancuhan baharu pada kadar "</item>
+        <item>" mL/L. Jangan guna untuk tambah air."</item>
+        <item>"Semak pam dan aliran air"</item>
+        <item>"Periksa akar"</item>
+        <item>"Semak pH dan EC"</item>
+        <item>"Bersihkan tangki"</item>
+        <item>"Waktu siang mesti bermula sebelum waktu malam."</item>
+        <item>"Setiap sela mesti 1 hingga 720 minit."</item>
+        <item>"Setiap tempoh mesti mempunyai masa hidup dan mati."</item>
+        <item>"Semak kuasa pam."</item>
+        <item>" jam"</item>
+        <item>"Masukkan nama pasu dan tanaman."</item>
+        <item>"Semak tarikh penanaman dan penjagaan."</item>
+        <item>"Buka semula pasu ini."</item>
+        <item>"Pilih nama pasu lain."</item>
+        <item>"Pasu · "</item>
+        <item>"Salad mentega"</item>
+        <item>"Selasih"</item>
+        <item>"Salad daun oak merah"</item>
+        <item>"Tingkap dapur"</item>
+        <item>"Campuran pasu"</item>
+        <item>"Hadapkan ke arah cahaya."</item>
+        <item>"Balkoni"</item>
+        <item>"Cili"</item>
+        <item>"Baja pasu contoh"</item>
+        <item>"Menara 0"</item>
+        <item>"Nutrien contoh A + B"</item>
+        <item>"5 mL setiap satu (demo)"</item>
+        <item>"Kapasiti mesti mencukupi untuk semua tanaman sedia ada."</item>
+        <item>"Petak tidak mencukupi."</item>
+        <item>"Senarai tanaman berubah. Buka semula menara ini."</item>
+        <item>"Tiada pelan menara yang disahkan. Semak kesesuaian hidroponik sebelum tetapkan air."</item>
+        <item>"Dos belum disahkan. Masukkan arahan produk jika sesuai."</item>
+        <item>"Bahasa"</item>
+        <item>"Bahasa aplikasi"</item>
+        <item>"Guna URL HTTPS Worker dan kod akses 24–64 aksara."</item>
+        <item>"Tarikh tanam"</item>
+        <item>"Tarikh semaian"</item>
+        <item>"Tarikh pemindahan"</item>
+        <item>"Menara 01"</item>
+        <item>"Menara 02"</item>
+        <item>"Menara 03"</item>
+        <item>" h"</item>
+        <item>"Selada"</item>
+        <item>"25–35 hari selepas pemindahan"</item>
+        <item>"Semak daun selepas 3–4 minggu (anggaran herba)"</item>
+        <item>"Kangkung"</item>
+        <item>"21–30 hari selepas semaian"</item>
+        <item>"Bayam"</item>
+        <item>"26–30 hari selepas semaian (anggaran bayam)"</item>
+        <item>"Sawi pak choy"</item>
+        <item>"35–60 hari mengikut varieti"</item>
+        <item>"Bayam Eropah"</item>
+        <item>"Kira-kira 42 hari dalam percubaan hidroponik"</item>
+        <item>"Tomato"</item>
+        <item>"60–75 hari selepas pemindahan"</item>
+        <item>"72–90 hari selepas pemindahan"</item>
+        <item>"Timun"</item>
+        <item>"45–60 hari dari biji benih (anggaran kebun)"</item>
+        <item>"Daun parsli"</item>
+        <item>"49–84 hari dalam percubaan hidroponik"</item>
+        <item>"Ketumbar"</item>
+        <item>"Semak daun apabila tinggi pokok 10–15 cm"</item>
+        <item>"Lobak merah kecil"</item>
+        <item>"28–40 hari dari biji benih (anggaran kebun)"</item>
+        <item>"Kacang buncis"</item>
+        <item>"54–65 hari dari biji benih untuk jenis renek"</item>
+        <item>"Bendi"</item>
+        <item>"50–60 hari selepas pemindahan"</item>
+        <item>"Terung"</item>
+        <item>"55–80 hari selepas pemindahan"</item>
+        <item>"Saderi"</item>
+        <item>"100–120 hari (anggaran kebun)"</item>
+        <item>"Pudina"</item>
+        <item>"Petik daun matang sebelum berbunga"</item>
+        <item>"Kacang pis"</item>
+        <item>"50–65 hari dari biji benih (anggaran kebun)"</item>
+        <item>"Cadangan tanaman"</item>
+    </string-array>
+</resources>

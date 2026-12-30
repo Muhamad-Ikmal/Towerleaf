@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="messages">
+        <item>"Menu"</item>
+        <item>"Sample"</item>
+        <item>"Garden"</item>
+        <item>"Daily care"</item>
+        <item>"Harvests"</item>
+        <item>"Plant"</item>
+        <item>"Garden overview"</item>
+        <item>"  ·  Demo garden"</item>
+        <item>"  ·  My garden"</item>
+        <item>"My Towers"</item>
+        <item>"My Pots"</item>
+        <item>"Sample plants and quantities for practice only."</item>
+        <item>"Open my garden"</item>
+        <item>"+  Add tower"</item>
+        <item>"Towers"</item>
+        <item>"Plants"</item>
+        <item>"Open"</item>
+        <item>"Due"</item>
+        <item>"All  "</item>
+        <item>"Open  "</item>
+        <item>"Full  "</item>
+        <item>"Full"</item>
+        <item>" open"</item>
+        <item>"No plants yet"</item>
+        <item>" slots filled"</item>
+        <item>"No harvest check"</item>
+        <item>"View  ›"</item>
+        <item>"Add your first tower. Count one slot for each planting pocket."</item>
+        <item>"No towers match this filter."</item>
+        <item>"Today’s care"</item>
+        <item>"Reminders"</item>
+        <item>"Today’s checklist"</item>
+        <item>"Reminders off · Enable notifications for daily and postponed checks."</item>
+        <item>"Daily reminder · "</item>
+        <item>" · For the active garden"</item>
+        <item>"Check the fill line before topping up."</item>
+        <item>"No volume set. Check the reservoir."</item>
+        <item>" L planned · Check level first"</item>
+        <item>"   Check reservoir level"</item>
+        <item>"   Check nutrients"</item>
+        <item>"No active tower crops."</item>
+        <item>"Harvest checks"</item>
+        <item>"Review tower"</item>
+        <item>" · Pot · "</item>
+        <item>"Review pot"</item>
+        <item>"No harvest checks scheduled."</item>
+        <item>"Harvest history"</item>
+        <item>"Your completed harvests will appear here."</item>
+        <item>"‹ Back"</item>
+        <item>"Edit"</item>
+        <item>" of "</item>
+        <item>" slots available"</item>
+        <item>" · Demo"</item>
+        <item>"Growing here"</item>
+        <item>"Planted"</item>
+        <item>"Batch override"</item>
+        <item>"Saved plant care"</item>
+        <item>"Water · "</item>
+        <item>"\nFertiliser · "</item>
+        <item>"Harvest"</item>
+        <item>"Remove without harvest"</item>
+        <item>"+  Add plants"</item>
+        <item>"Tower full"</item>
+        <item>"Shared reservoir"</item>
+        <item>"Reservoir check · "</item>
+        <item>"No fertiliser plan"</item>
+        <item>"Next check "</item>
+        <item>" at "</item>
+        <item>"Edit care plan"</item>
+        <item>"Harvest all &amp; reset tower"</item>
+        <item>"Delete empty tower"</item>
+        <item>"Delete "</item>
+        <item>"Harvest history is kept."</item>
+        <item>"Delete"</item>
+        <item>"Record harvest?"</item>
+        <item>"Remove plants?"</item>
+        <item>"All crops"</item>
+        <item>"\nThis frees "</item>
+        <item>" slots "</item>
+        <item>"and saves the harvest."</item>
+        <item>"without a harvest record."</item>
+        <item>"Remove"</item>
+        <item>" slots freed"</item>
+        <item>"+  Create tower"</item>
+        <item>"Choose a demo tower"</item>
+        <item>"Choose a tower"</item>
+        <item>"Cancel"</item>
+        <item>"Tower name"</item>
+        <item>"Total planting slots"</item>
+        <item>"Choose an illustration"</item>
+        <item>"Leafy greens"</item>
+        <item>"Herbs"</item>
+        <item>"Red lettuce"</item>
+        <item>"Use one slot per plant. Add your plants after saving."</item>
+        <item>"Add tower"</item>
+        <item>"Edit tower"</item>
+        <item>"Save"</item>
+        <item>"Enter a tower name."</item>
+        <item>"Choose a different tower name."</item>
+        <item>"Capacity must cover all "</item>
+        <item>" plants."</item>
+        <item>"Set one plan for this reservoir. Check the actual water level before adding water."</item>
+        <item>"Daily reservoir check"</item>
+        <item>"Enter your measured top-up volume in litres for each temperature range. Leave a range blank if unknown."</item>
+        <item>"Below 25°C (L)"</item>
+        <item>"25°C to under 32°C (L)"</item>
+        <item>"32°C and above (L)"</item>
+        <item>"Optional fertiliser plan. Follow the product label. Clear both fields to turn off nutrient checks."</item>
+        <item>"Fertiliser type or product"</item>
+        <item>"Amount including units"</item>
+        <item>"Next nutrient check"</item>
+        <item>"Nutrient check time"</item>
+        <item>"Repeat every (days)"</item>
+        <item>" care plan"</item>
+        <item>"Include both product and amount."</item>
+        <item>"Set weather"</item>
+        <item>"Weather"</item>
+        <item>"A local reading selects the volume you saved for this temperature. Manual readings expire after 24 hours."</item>
+        <item>"Temperature (°C)"</item>
+        <item>"Or look up outdoor conditions for a city. Your search and the selected city’s coordinates go to Open-Meteo. Live readings expire after 3 hours."</item>
+        <item>"City or town"</item>
+        <item>"Search locations"</item>
+        <item>"Enter a town or city."</item>
+        <item>"Garden weather"</item>
+        <item>"Use manual reading"</item>
+        <item>"Enter a temperature from −60 to 65°C."</item>
+        <item>"Manual"</item>
+        <item>"Checking Open-Meteo…"</item>
+        <item>"No results. Try a nearby city."</item>
+        <item>"Choose location"</item>
+        <item>"Live"</item>
+        <item>"Weather updated"</item>
+        <item>"Weather unavailable. Enter a manual reading."</item>
+        <item>"Open demo garden"</item>
+        <item>"Daily reminder"</item>
+        <item>"Beginner guide"</item>
+        <item>"About Towerleaf"</item>
+        <item>"Restore demo data"</item>
+        <item>"Demo garden"</item>
+        <item>"My garden"</item>
+        <item>"Towers and pots"</item>
+        <item>"1. Open My garden. Count one slot per planting pocket and add a tower.\n\n2. Add one batch per crop and planting date. Choose a date to inspect growth.\n\n3. Edit the care plan. Set your daily check, measured water volumes and product instructions for the shared reservoir.\n\n4. Set your local temperature. Tick off the checklist after checking levels. No pump is controlled by this app.\n\n5. Harvest individual batches or the whole tower. Check Harvests for the dates and counts.\n\n6. Under My Pots, add soil plants and log a moisture check. Plant details can also create pots or tower batches.\n\n7. Set your pump schedule in a tower. ON and OFF show expected times only."</item>
+        <item>"Your data stays on this device. The sample garden and your own records are separate. Clearing app data or uninstalling removes both.\n\nDaily care shows tower and pot tasks. An optional general notification reminds you to open the checklist.\n\nWeather by Open-Meteo and location data by GeoNames. The Plant list is shared across gardens. Unrecognised names go to iNaturalist for lookup. Photos may load from its image hosts. Optional AI care sends verified plant IDs and names to your Worker. Sample quantities are for demonstration only."</item>
+        <item>"Restore samples?"</item>
+        <item>"Replace only the demo garden. Your own plants stay unchanged."</item>
+        <item>"Restore"</item>
+        <item>"OK"</item>
+        <item>"One daily alert for the active garden opens your checklist. Postponed pot checks add a follow-up after two hours. Android may delay it to save battery. The plan times are shown in Daily care."</item>
+        <item>"Daily notification"</item>
+        <item>"Turn off reminder"</item>
+        <item>"Reminder off"</item>
+        <item>"Enable"</item>
+        <item>"Enable notifications for Towerleaf in Android settings."</item>
+        <item>"Daily reminder set for "</item>
+        <item>"Notifications are off. You can still use Daily care."</item>
+        <item>"Enter a whole number from 1 to "</item>
+        <item>"Enter litres from 0 to 9999 or leave blank."</item>
+        <item>"Check the tower name and capacity."</item>
+        <item>"Disconnect AI care?"</item>
+        <item>"Your saved estimates will remain on this device."</item>
+        <item>"Disconnect"</item>
+        <item>"AI care"</item>
+        <item>"Optional for individual species outside the 18 care profiles. Deploy the included care-worker first. Only the verified scientific name and plant ID go to your Worker. Usage may incur charges."</item>
+        <item>"Your HTTPS Worker URL"</item>
+        <item>"Worker access code"</item>
+        <item>"This connection lasts until the screen is recreated. Never enter an account password or provider API key."</item>
+        <item>"AI on"</item>
+        <item>"AI care enabled for new plant searches"</item>
+        <item>"Look up a common or scientific name."</item>
+        <item>"Enter plant name"</item>
+        <item>"Search"</item>
+        <item>"Kangkung"</item>
+        <item>"Selada"</item>
+        <item>"Basil"</item>
+        <item>"199 plants offline • Other names are checked online with iNaturalist."</item>
+        <item>"Invalid plant name. Try kangkung or Lactuca sativa."</item>
+        <item>"Checking plant names…"</item>
+        <item>"Plant found. Preparing AI care notes…"</item>
+        <item>"AI care unavailable. You can still save and edit this plant."</item>
+        <item>"Invalid or unrecognised plant name. Try the scientific name."</item>
+        <item>"Couldn’t verify this name online. Check your connection or try an offline crop."</item>
+        <item>"Did you mean "</item>
+        <item>"Search result"</item>
+        <item>"Choose a match"</item>
+        <item>"My plants  ·  "</item>
+        <item>"Add a plant to keep its photo and care notes here. Your list is shared across both gardens."</item>
+        <item>"Explore crops"</item>
+        <item>"Your notes"</item>
+        <item>"AI estimate • Check before use"</item>
+        <item>"Name verified • Add care notes"</item>
+        <item>"Care guide"</item>
+        <item>"Show details"</item>
+        <item>"Remove this saved card and your notes? Existing plantings stay unchanged."</item>
+        <item>"Saved ✓"</item>
+        <item>"Add"</item>
+        <item>"Back to planting"</item>
+        <item>"Choose a saved plant first."</item>
+        <item>" tower(s) and "</item>
+        <item>" pot(s). Applying updates recalculates checks from recorded start dates. Shared pump and reservoir plans stay unchanged. Other gardens keep their existing copies."</item>
+        <item>" planting(s) have custom care or a different start stage and will keep their settings."</item>
+        <item>"Update existing plantings?"</item>
+        <item>"Future only"</item>
+        <item>"Update existing"</item>
+        <item>"Changes saved"</item>
+        <item>" added to My plants"</item>
+        <item>"Close"</item>
+        <item>"Photo unavailable"</item>
+        <item>"AI estimate. Check with a local grower or a crop guide before use."</item>
+        <item>"Includes your edits. Check amounts again before use."</item>
+        <item>"Choose saved plant"</item>
+        <item>"Save &amp; choose"</item>
+        <item>"Choosing a destination saves this card in My plants first."</item>
+        <item>"Plant in demo garden"</item>
+        <item>"Plant in my garden"</item>
+        <item>"Add to tower"</item>
+        <item>"Add to pot"</item>
+        <item>"Soil pot"</item>
+        <item>"Suitability · "</item>
+        <item>"Hydroponic tower"</item>
+        <item>"Water amount"</item>
+        <item>"Fertiliser amount"</item>
+        <item>"Reference EC "</item>
+        <item>" mS/cm (Oklahoma State). This measures nutrient solution strength."</item>
+        <item>"Calculate amounts"</item>
+        <item>"Timing reference"</item>
+        <item>"Reminder"</item>
+        <item>"Original estimate · "</item>
+        <item>". Timing varies with variety and conditions."</item>
+        <item>"View plant on iNaturalist ↗"</item>
+        <item>"No browser available."</item>
+        <item>" • Set care and harvest timing here."</item>
+        <item>"Display name"</item>
+        <item>"Tower water notes"</item>
+        <item>"Tower fertiliser notes"</item>
+        <item>"Harvest reference notes"</item>
+        <item>"Edit plant"</item>
+        <item>"Fill each field or enter Unknown."</item>
+        <item>"Complete both fields in each calculation you use."</item>
+        <item>"Complete either pair or both. Water is measured once for the whole tower."</item>
+        <item>"Fill line (L)"</item>
+        <item>"Water in reservoir (L)"</item>
+        <item>"For a fresh nutrient mix only. Use the label rate for one product. Check plant suitability first."</item>
+        <item>"Fresh batch (L)"</item>
+        <item>"Label rate (mL/L)"</item>
+        <item>"Review"</item>
+        <item>"Complete at least one pair."</item>
+        <item>"Fertiliser · "</item>
+        <item>"Amounts for "</item>
+        <item>"Add to My plants"</item>
+        <item>"Snoozed until "</item>
+        <item>"Check soil today"</item>
+        <item>"Check soil "</item>
+        <item>"+  Add pot"</item>
+        <item>"Pots"</item>
+        <item>"Soil checks"</item>
+        <item>"Feed"</item>
+        <item>"Your first pot"</item>
+        <item>"Add a pot above or open a plant’s details and choose Add to pot. Set your first soil check and use Daily care to log it."</item>
+        <item>"Browse plants"</item>
+        <item>"No watering logged"</item>
+        <item>"Last watered "</item>
+        <item>"Feel the soil before watering."</item>
+        <item>" Your amount · "</item>
+        <item>"Watered"</item>
+        <item>"Still moist"</item>
+        <item>"Check again tomorrow"</item>
+        <item>"Remind later · 2 hours"</item>
+        <item>"Postponed in the app. Enable alerts for a notification."</item>
+        <item>"Soil check postponed for two hours"</item>
+        <item>"Resume check"</item>
+        <item>"Fertiliser due · "</item>
+        <item>"Mark as fed"</item>
+        <item>"Harvest check due · "</item>
+        <item>"Harvest check · "</item>
+        <item>"View pot"</item>
+        <item>"Pot care"</item>
+        <item>"No pot checks due today."</item>
+        <item>"Planted "</item>
+        <item>"Pot size · "</item>
+        <item>"Soil · "</item>
+        <item>"Check every "</item>
+        <item>" day(s) after watering. If still moist, check again tomorrow."</item>
+        <item>"Last watered · "</item>
+        <item>"No record"</item>
+        <item>"\nNext check "</item>
+        <item>" · Every "</item>
+        <item>" days"</item>
+        <item>"Last fed · "</item>
+        <item>"Harvest · "</item>
+        <item>"Log watering now"</item>
+        <item>"Harvest plant"</item>
+        <item>"Delete pot"</item>
+        <item>"Pot details"</item>
+        <item>"Harvest "</item>
+        <item>"Save one plant to Harvests and remove this pot from active care."</item>
+        <item>"Remove this pot and its care schedule without a harvest record."</item>
+        <item>" / day"</item>
+        <item>"Pump  ·  "</item>
+        <item>"Pump schedule off"</item>
+        <item>"24-hour plan, green for ON, dark marker for current time"</item>
+        <item>"Pump schedule"</item>
+        <item>"Schedule off"</item>
+        <item>"Use your pump timer’s settings to preview the daily cycle here."</item>
+        <item>"ON"</item>
+        <item>"OFF"</item>
+        <item>"No planting"</item>
+        <item>"Newest · "</item>
+        <item>" · Day "</item>
+        <item>"Scheduled "</item>
+        <item>" · in "</item>
+        <item>" min"</item>
+        <item>"Green = ON  ·  Marker = now"</item>
+        <item>"Day"</item>
+        <item>"Night"</item>
+        <item>" kWh / day"</item>
+        <item>"Seedling plan · Day "</item>
+        <item>" · Check root reach and review the timer."</item>
+        <item>" · Review after the first week."</item>
+        <item>"Schedule only. Set your physical timer separately and verify flow at the tower."</item>
+        <item>"Edit pump schedule"</item>
+        <item>"Set pump schedule"</item>
+        <item>"Turn off preview"</item>
+        <item>"Check exposed roots and the reservoir in the heat."</item>
+        <item>"Maintenance intervals"</item>
+        <item>"m on / "</item>
+        <item>"m off"</item>
+        <item>"Choose a timer plan"</item>
+        <item>"Standard · 7 h/day"</item>
+        <item>"Hot sun · 9 h/day"</item>
+        <item>"Seedling · 6 h/day"</item>
+        <item>"Custom · Set times and cycles"</item>
+        <item>"Each period starts ON. The next period restarts the cycle. Match your equipment’s instructions."</item>
+        <item>"Day starts"</item>
+        <item>"Day ON (min)"</item>
+        <item>"Day OFF (min)"</item>
+        <item>"Night starts"</item>
+        <item>"Night ON (min)"</item>
+        <item>"Night OFF (min)"</item>
+        <item>" scheduled daily. Choose Custom to change the times."</item>
+        <item>"Pump power in W (optional)"</item>
+        <item>" plan"</item>
+        <item>"Pump flow and reservoir level are daily checks. Set other intervals in days. Leave a field blank to disable that task."</item>
+        <item>" (days)"</item>
+        <item>"Maintenance"</item>
+        <item>"Review seedling plan"</item>
+        <item>"Review harvest"</item>
+        <item>"Demo garden · One plant per pot"</item>
+        <item>"My garden · One plant per pot"</item>
+        <item>"Demo tower"</item>
+        <item>"My tower"</item>
+        <item>"Pot name"</item>
+        <item>"Saved plant"</item>
+        <item>"Planted on"</item>
+        <item>"Add pot"</item>
+        <item>"Edit pot"</item>
+        <item>"Add plants"</item>
+        <item>"Edit plants"</item>
+        <item>"Plant count"</item>
+        <item>"Max "</item>
+        <item>"Pot size with units"</item>
+        <item>"Soil or potting mix"</item>
+        <item>"Location"</item>
+        <item>"Outdoors"</item>
+        <item>"Indoors"</item>
+        <item>"Notes"</item>
+        <item>"Use saved care settings"</item>
+        <item>"Overrides apply to this batch only. Change the pump and shared feeding schedule on the tower."</item>
+        <item>"Water notes"</item>
+        <item>"Fertiliser notes"</item>
+        <item>"Earliest harvest (days)"</item>
+        <item>"Latest harvest (days)"</item>
+        <item>"Leave both blank for no harvest reminder."</item>
+        <item>"Choose a saved plant to replace the custom care."</item>
+        <item>"Choose plant"</item>
+        <item>" date"</item>
+        <item>"Search My plants"</item>
+        <item>"Common or scientific name"</item>
+        <item>"No saved plants yet. Add a plant to your library to continue."</item>
+        <item>"No matching saved plants."</item>
+        <item>"+ Add new plant"</item>
+        <item>"Enter a plant count."</item>
+        <item>"Enter 1–"</item>
+        <item>" plants. Only "</item>
+        <item>" slots available."</item>
+        <item>"Tower will be full"</item>
+        <item>" slots remaining"</item>
+        <item>"Choose today or an earlier date."</item>
+        <item>"Select a saved plant to load care and harvest information."</item>
+        <item>"Existing planting · Choose a saved plant to link its care. Otherwise the current plan is kept."</item>
+        <item>"No harvest reminder"</item>
+        <item>"Estimated harvest"</item>
+        <item>"No duration saved. You can plant without a harvest reminder."</item>
+        <item>"First check · "</item>
+        <item>"Marked unsuitable for soil pots."</item>
+        <item>"Changing species resets watering and feeding history for this pot."</item>
+        <item>"Tower pump · "</item>
+        <item>"No timer set"</item>
+        <item>"Edit plant information"</item>
+        <item>"Check the planting date."</item>
+        <item>"Choose a saved plant."</item>
+        <item>"Harvest reminder"</item>
+        <item>"Only these day counts set dates. Leave both blank for no reminder. Use the same number twice for one date."</item>
+        <item>"Count from"</item>
+        <item>"Soil pot care"</item>
+        <item>"Pot suitability"</item>
+        <item>"Days between soil checks after watering"</item>
+        <item>"Soil water amount with units (optional)"</item>
+        <item>"Soil fertiliser and label amount (optional)"</item>
+        <item>"Days between feeds"</item>
+        <item>"Tower preferences"</item>
+        <item>"Tower suitability"</item>
+        <item>"Preferred pump plan"</item>
+        <item>"Review pump flow, reservoir levels and harvest checks."</item>
+        <item>"Check the soil in "</item>
+        <item>" and "</item>
+        <item>" more pot(s)."</item>
+        <item>" Review tower care too."</item>
+        <item>"Time to check the soil"</item>
+        <item>"Demo garden check"</item>
+        <item>"Time for a garden check"</item>
+        <item>"Check your crop name, plant count and dates."</item>
+        <item>"You can use up to "</item>
+        <item>" slots."</item>
+        <item>"Ready to plant"</item>
+        <item>"Harvest check due"</item>
+        <item>"Harvest in "</item>
+        <item>" day"</item>
+        <item>"Planting"</item>
+        <item>"Sowing"</item>
+        <item>"Transplanting"</item>
+        <item>"Unconfirmed"</item>
+        <item>"Suitable"</item>
+        <item>"Unsuitable"</item>
+        <item>"Use tower timer"</item>
+        <item>"Standard"</item>
+        <item>"Hot sun"</item>
+        <item>"Seedling"</item>
+        <item>"Custom"</item>
+        <item>"Enter a valid harvest range or leave both fields empty."</item>
+        <item>"Care intervals must be 1–365 days."</item>
+        <item>" days from "</item>
+        <item>"No harvest date saved"</item>
+        <item>"Check moisture every "</item>
+        <item>" after watering.\nWater · "</item>
+        <item>"Check soil first. No amount saved."</item>
+        <item>"No feeding reminder"</item>
+        <item>" every "</item>
+        <item>"No harvest check scheduled"</item>
+        <item>"Marked unsuitable for towers. "</item>
+        <item>"Preferred pump plan differs from this tower. "</item>
+        <item>"EC ranges do not overlap with "</item>
+        <item>"Mixed tower. Check that all crops can share the pump and nutrients. "</item>
+        <item>"Shared feed · "</item>
+        <item>"Shared settings stay unchanged."</item>
+        <item>"Measure the shortfall to the reservoir fill line."</item>
+        <item>"Use the product label for a fresh mix."</item>
+        <item>"No verified harvest time for this plant. Check your variety or add your own notes."</item>
+        <item>"Unreadable plant record"</item>
+        <item>"Check the fill line and current reservoir volume."</item>
+        <item>" L top-up for a "</item>
+        <item>" L fill line at "</item>
+        <item>" L. Recheck before use."</item>
+        <item>"Enter the fresh batch volume and label rate."</item>
+        <item>" mL for "</item>
+        <item>" L of fresh solution at "</item>
+        <item>" mL/L. Not a top-up dose."</item>
+        <item>"Check pump &amp; water flow"</item>
+        <item>"Inspect roots"</item>
+        <item>"Check pH &amp; EC"</item>
+        <item>"Clean reservoir"</item>
+        <item>"Choose a day start earlier than the night start."</item>
+        <item>"Each interval needs 1 to 720 minutes."</item>
+        <item>"Each time window needs room for an ON and an OFF period."</item>
+        <item>"Check the pump power."</item>
+        <item>" h"</item>
+        <item>"Enter a pot name and a plant."</item>
+        <item>"Check the planting and care dates."</item>
+        <item>"Reopen this pot."</item>
+        <item>"Choose a different pot name."</item>
+        <item>"Pot · "</item>
+        <item>"Butterhead"</item>
+        <item>"Sweet basil"</item>
+        <item>"Red oak lettuce"</item>
+        <item>"Kitchen window"</item>
+        <item>"Potting mix"</item>
+        <item>"Turn towards the light."</item>
+        <item>"Balcony"</item>
+        <item>"Chilli pepper"</item>
+        <item>"Sample pot fertiliser"</item>
+        <item>"Tower 0"</item>
+        <item>"Sample nutrient A + B"</item>
+        <item>"5 mL each (demo)"</item>
+        <item>"Capacity must cover all existing plants."</item>
+        <item>"Not enough slots."</item>
+        <item>"Plant list changed. Reopen this tower."</item>
+        <item>"No verified tower plan. Confirm hydroponic suitability before setting a water amount."</item>
+        <item>"No verified dose. Enter your product instructions if suitable for this plant."</item>
+        <item>"Language"</item>
+        <item>"App language"</item>
+        <item>"Use your HTTPS Worker URL and a 24–64 character access code."</item>
+        <item>"Planting date"</item>
+        <item>"Sowing date"</item>
+        <item>"Transplanting date"</item>
+        <item>"Tower 01"</item>
+        <item>"Tower 02"</item>
+        <item>"Tower 03"</item>
+        <item>" d"</item>
+        <item>"Lettuce"</item>
+        <item>"25–35 days after transplanting"</item>
+        <item>"Check for leaves after 3–4 weeks (herb estimate)"</item>
+        <item>"Water spinach"</item>
+        <item>"21–30 days from sowing"</item>
+        <item>"Vegetable amaranth"</item>
+        <item>"26–30 days from sowing (bayam estimate)"</item>
+        <item>"Pak choi"</item>
+        <item>"35–60 days depending on variety"</item>
+        <item>"Spinach"</item>
+        <item>"About 42 days in a hydroponic trial"</item>
+        <item>"Tomato"</item>
+        <item>"60–75 days from transplanting"</item>
+        <item>"72–90 days from transplanting"</item>
+        <item>"Cucumber"</item>
+        <item>"45–60 days from seed (garden estimate)"</item>
+        <item>"Parsley"</item>
+        <item>"49–84 days in a hydroponic trial"</item>
+        <item>"Coriander"</item>
+        <item>"Check leaves when plants reach 10–15 cm"</item>
+        <item>"Radish"</item>
+        <item>"28–40 days from seed (garden estimate)"</item>
+        <item>"Common bean"</item>
+        <item>"54–65 days from seed for bush beans"</item>
+        <item>"Okra"</item>
+        <item>"50–60 days from transplanting"</item>
+        <item>"Eggplant"</item>
+        <item>"55–80 days from transplanting"</item>
+        <item>"Celery"</item>
+        <item>"100–120 days (garden estimate)"</item>
+        <item>"Spearmint"</item>
+        <item>"Pick established leaves before flowering"</item>
+        <item>"Garden pea"</item>
+        <item>"50–65 days from seed (garden estimate)"</item>
+        <item>"Suggested plants"</item>
+    </string-array>
+</resources>
